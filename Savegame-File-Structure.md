@@ -28,22 +28,22 @@ Position	| 	Length (in bytes)	| 	Type	| 	Name	| 	Comment	| 	Example	| 	Example M
 0x0000002D	| 	4	| 	Int32	| 	stylefacegear	| 	 	| 	40 9C 00 00	| 	Blindfold
 0x00000031	| 	4	| 	Int32	| 	styleweapon	| 	 	| 	50 C3 00 00	| 	Wooden Sword
 0x00000035	| 	4	| 	Int32	| 	styleshield	| 	 	| 	20 4E 00 00	| 	Wooden Shield
-0x00000039	| 	1	| 	bool	| 	HatHidden?	| 	 	| 	_00	| 	Not Hidden
-0x0000003A	| 	1	| 	bool	| 	FacegearHidden?	| 	 	| 	_01	| 	Hidden
+0x00000039	| 	1	| 	bool	| 	HatHidden?	| 	 	| 	00	| 	Not Hidden
+0x0000003A	| 	1	| 	bool	| 	FacegearHidden?	| 	 	| 	01	| 	Hidden
 0x0000003B	| 	4	| 	Int32	| 	lastOneHander	| 	 	| 	50 C3 00 00	| 	Wooden Sword
 0x0000003F	| 	4	| 	Int32	| 	LastTwoHander	| 	 	| 	6F EA 00 00	| 	Angels Thirst
 0x00000043	| 	4	| 	Int32	| 	LastBow	| 	 	| 	FF FF FF FF	| 	None
-0x00000047	| 	1	| 	byte	| 	Quickslot0Type	| 	If 1{length 4} else if 2 {length 2} else length 0 	| 	_01	| 	
+0x00000047	| 	1	| 	byte	| 	Quickslot0Type	| 	If 1{length 4} else if 2 {length 2} else length 0 	| 	01	| 	
 0x00000048	| 	2	| 	Int32/Int16	| 	QuickSlot0	| 	We have 10 Quickslots	| 	34 27 00 00	| 	Gift Box
 …	| 		| 		| 		| 		| 		| 	
 Offset	| 	  	| 	  	| 	 	| 	 	| 		| 	
-0x00000000	| 	1	| 	byte	| 	HairColor	| 	 	| 	_00	| 	Black
-0x00000001	| 	1	| 	byte	| 	SkinColor	| 	 	| 	_01	| 	
-0x00000002	| 	1	| 	byte	| 	PonchoColor	| 	 	| 	_04	| 	LightGrey
-0x00000003	| 	1	| 	byte	| 	ShirtColor	| 	 	| 	_04	| 	LightGrey
-0x00000067	| 	1	| 	byte	| 	PantsColor	| 	 	| 	_06	| 	DarkRed
-0x00000004	| 	1	| 	byte	| 	male?	| 	 	| 	_01	| 	Male
-0x00000005	| 	1	| 	byte	| 	name_length	| 	 	| 	_08	| 	8 Charakters Nickname
+0x00000000	| 	1	| 	byte	| 	HairColor	| 	 	| 	00	| 	Black
+0x00000001	| 	1	| 	byte	| 	SkinColor	| 	 	| 	01	| 	
+0x00000002	| 	1	| 	byte	| 	PonchoColor	| 	 	| 	04	| 	LightGrey
+0x00000003	| 	1	| 	byte	| 	ShirtColor	| 	 	| 	04	| 	LightGrey
+0x00000067	| 	1	| 	byte	| 	PantsColor	| 	 	| 	06	| 	DarkRed
+0x00000004	| 	1	| 	byte	| 	male?	| 	 	| 	01	| 	Male
+0x00000005	| 	1	| 	byte	| 	name_length	| 	 	| 	08	| 	8 Charakters Nickname
 0x00000006	| 	name_length	| 	Char[]	| 	Nickname	| 	 	| 	54 6F 6C 69 6B 35 31 38	| 	Tolik518
 ..	| 	 	| 	 	| 		| 	 	| 		| 	
 Offset	| 	 	| 	 	| 		| 	 	| 		| 	
@@ -73,7 +73,7 @@ Offset	| 		| 		| 		| 		| 		|
 Offset	| 		| 		| 		| 		| 		| 	
 0x00000000	| 	4	| 	Int32	| 	Skill/Talents Count	| 		| 	0D 00 00 00	| 	13 different skills
 0x00000004	| 	2	| 	Int16	| 	Skill/talent ID	| 		| 	E9 03	| 	Two Handed Spin
-0x00000006	| 	1	| 	Byte	| 	Skill/Talent Level	| 		| 	_09	| 	Level 9
+0x00000006	| 	1	| 	Byte	| 	Skill/Talent Level	| 		| 	09	| 	Level 9
 …	| 		| 		| 		| 		| 		| 	
 Offset	| 		| 		| 		| 		| 		| 	
 0x00000000	| 	2	| 	Int16	| 	Level	| 		| 	1C	| 	28
@@ -82,7 +82,7 @@ Offset	| 		| 		| 		| 		| 		|
 0x0000000A 	| 	4	| 	Int32	| 	EXP ??	| 		| 	10 27 00 00	| 	10000 ???
 0x0000000E 	| 	2	| 	Int16	| 	Talent Point	| 		| 	01 00	| 	1
 0x00000010	| 	2	| 	Int16	| 	Silver Skill point	| 		| 	06 00	| 	6
-0x00000012	| 	2	| 	Int16	| 	Gold Skill point	| 		| 	01 00	| 	1 Exp 
+0x00000012	| 	2	| 	Int16	| 	Gold Skill point	| 		| 	01 00	| 	1 
 0x00000014	| 	4	| 	Int32	| 	Money/Gold	| 		| 	01 27 01 00	| 	75521 Gold
 
 
